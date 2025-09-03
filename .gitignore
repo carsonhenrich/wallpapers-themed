@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2025 Carson Henrich <carson03henrich@gmail.com>
+#
+# SPDX-License-Identifier: Unlicense
+
+.devenv
+.direnv
+.pre-commit-config.yaml
+result
