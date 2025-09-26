@@ -62,7 +62,7 @@
                         url = "https://github.com/carsonhenrich/wallpapers";
                         branchName = "main";
                         fetchLFS = true;
-                        sha256 = "sha256-9KO7OX5TNuju2cJF6VjB51F159WaxE9SIvYx3vA4Mf0=";
+                        sha256 = "sha256-jHREsl8IH2fbD6eyFqk96Yf2MdoZHvVwn7vYRJmHrCw=";
                       };
                     })
                     {
